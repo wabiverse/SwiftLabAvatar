@@ -1,0 +1,3 @@
+[submodule "LabAvatar"]
+	path = LabAvatar
+	url = https://github.com/meshula/LabAvatar.git

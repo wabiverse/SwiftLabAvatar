@@ -1,0 +1,6 @@
+module LabAvatarHost {
+  header "LabAvatarHost/HostRig.h"
+  header "LabAvatarHost/HostAvatar.h"
+  requires cplusplus
+  export *
+}
